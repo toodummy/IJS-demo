@@ -1,7 +1,7 @@
 /* Each composition keeps its visual identity in both palettes. */
 html.light .app-shell:not(.look-classic){--ink:#172a38;--hint:#425b6d;--mint:#007d74;--line:#bed0da;background:var(--concept-bg,#eef4f7)!important;color:var(--ink)!important}
 html.light .app-shell.look-gallery{--concept-bg:#f6f7f5}
-html.light .app-shell.look-control{--concept-bg:#e9f0fa}
+html.light .app-shell.look-control{--concept-bg:#f8f8fc}
 html.light .app-shell.look-atlas{--concept-bg:#e8f3f5}
 html.light .app-shell:not(.look-classic) :is(.concept-header,.concept-bottom,.desktop-sidebar){background:#f8fbfd!important;color:var(--ink);border-color:var(--line)}
 html.light .app-shell:not(.look-classic) .desktop-sidebar :is(.brand,.house-label,.sidebar-account,.connection-card){color:var(--ink)}
