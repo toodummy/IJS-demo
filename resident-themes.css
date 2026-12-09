@@ -1,0 +1,32 @@
+/* Each composition keeps its visual identity in both palettes. */
+html.light .app-shell:not(.look-classic){--ink:#172a38;--hint:#425b6d;--mint:#007d74;--line:#bed0da;background:var(--concept-bg,#eef4f7)!important;color:var(--ink)!important}
+html.light .app-shell.look-gallery{--concept-bg:#f6f7f5}
+html.light .app-shell.look-control{--concept-bg:#e9f0fa}
+html.light .app-shell.look-atlas{--concept-bg:#e8f3f5}
+html.light .app-shell:not(.look-classic) :is(.concept-header,.concept-bottom,.desktop-sidebar){background:#f8fbfd!important;color:var(--ink);border-color:var(--line)}
+html.light .app-shell:not(.look-classic) .desktop-sidebar :is(.brand,.house-label,.sidebar-account,.connection-card){color:var(--ink)}
+html.light :is(.concept-header nav button,.concept-tools button,.concept-help,.gallery-front .concept-kicker,.district-info .concept-kicker,.district-detail small){color:#425b6d}
+html.light :is(.concept-header nav,.concept-bottom) button[aria-current=page]{color:#00695f}
+html.light :is(.concept-tools button,.concept-header nav button):hover{background:#dcebef}
+html.light :is(.control-front .entry-line,.atlas-front .ask-entry,.control-tile){background:#dce9f7;color:#172a38}
+html.light .control-front .human-entry{background:#c9efe9}
+html.light .control-tile.heat{background:linear-gradient(120deg,#d2e8ff,#dfe8fc)}
+html.light .control-tile.places{background:#d4edea}
+html.light :is(.district,.atlas-front .district){background:#f5fbfb;color:#172a38}
+html.light .district-tabs button{color:#344f61;border-color:#a8beca}
+html.light .district-tabs button[aria-pressed=true]{color:#0a4f49;background:#c9eee7}
+html.light .geo-action{color:#006b64}
+html.light :is(.fh-signal-hero,.fh-plan){background:linear-gradient(133deg,#f5fafc,#d8e9f5);color:#142d40}
+html.light .fh-signal-hero p{color:#405e73}
+html.light .fh-wave path{stroke:#38729b}
+html.light .fh-wave path:nth-child(8n+1){stroke:#00887e}
+html.light .fh-help button,html.light .fh-tabs button{background:#dcecf4;color:#142d40}
+html.light .fh-help button:first-child,html.light .fh-tabs button[aria-pressed=true]{background:#b4e9e2;color:#123633}
+html.dark .fh-editorial{background:#182833;color:#edf6f8}
+html.dark .fh-editorial button{background:#274451;color:#eef8fc}
+html.dark .fh-route{background:repeating-linear-gradient(120deg,transparent 0 50px,#638c9720 51px 52px),#182c37;color:#eff8fa}
+html.light .resident-ai[open]{background:#f7fbfd;color:#142e40;border-color:#afc6d3}
+html.light .resident-ai :is(header small,.ai-stream p,.concept-kicker){color:#475f72}
+html.light .resident-ai :is(header,form){border-color:#b9cdd7}
+html.light .resident-ai :is(input,.ai-turn div){background:#e5eff5;color:#142e40}
+html.light .ai-chips button{color:#00695f}
